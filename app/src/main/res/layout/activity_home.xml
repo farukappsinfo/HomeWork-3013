@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#F0F2F5"
+    tools:context=".HomeActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My HomeWorks"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1A73E8"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnHW1"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="HomeWork 3013.1"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1A73E8"
+        app:cornerRadius="10dp"/>
+
+    <Button
+        android:id="@+id/btnHW2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="HomeWork 3013.2"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:backgroundTint="#1A73E8"
+        app:cornerRadius="10dp"/>
+
+</LinearLayout>
